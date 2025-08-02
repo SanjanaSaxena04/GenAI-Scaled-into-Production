@@ -66,5 +66,4 @@ Role-based access for multi-user deployments
 This project is licensed under the MIT License.
 
 
-## 📁 Folder Structure
 
