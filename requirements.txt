@@ -1,0 +1,58 @@
+# Core web framework
+streamlit>=1.28.0
+
+# Document processing and embeddings
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+langchain-groq>=0.0.3
+langchain-qdrant>=0.0.3
+
+# Vector database
+qdrant-client>=1.7.0
+
+# Document loaders and processing
+unstructured[all-docs]
+python-docx>=0.8.11
+python-pptx>=0.6.21
+
+# Text processing and NLP
+nltk>=3.8
+sentence-transformers>=2.2.2
+
+# Embeddings
+huggingface-hub>=0.19.0
+transformers>=4.35.0
+torch>=2.0.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# HTTP and API
+requests>=2.31.0
+httpx>=0.25.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Logging and monitoring
+langsmith>=0.0.70
+
+# Additional utilities
+pathlib2>=2.3.7
+typing-extensions>=4.8.0
+
+unstructured[docx]
+langchain-groq 
+langchain-qdrant
+sentence-transformers
+langchain-huggingface
+langchain huggingface-hub
+
+
+
+
+# Optional: For better performance
+# faiss-cpu>=1.7.4  # Alternative vector store
+# chromadb>=0.4.0   # Alternative vector store
